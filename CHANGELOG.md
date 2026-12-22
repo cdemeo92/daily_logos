@@ -1,3 +1,5 @@
+## [1.36.6](https://github.com/cdemeo92/daily_logos/compare/v1.36.5...v1.36.6) (2026-12-22)
+
 ## [1.36.5](https://github.com/cdemeo92/daily_logos/compare/v1.36.4...v1.36.5) (2026-11-23)
 
 ## [1.36.4](https://github.com/cdemeo92/daily_logos/compare/v1.36.3...v1.36.4) (2026-11-02)
