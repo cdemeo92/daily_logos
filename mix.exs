@@ -63,7 +63,7 @@ defmodule DailyLogos.MixProject do
       {:tailwind, "~> 0.3", runtime: Mix.env() == :dev},
       {:testcontainers, "~> 2.3", only: [:dev, :test]},
       {:ueberauth, "~> 0.10.8"},
-      {:ueberauth_google, "~> 0.12.1"},
+      {:ueberauth_google, "~> 0.13.0"},
       {:ueberauth_github, "~> 0.8.3"},
       {:ueberauth_facebook, "~> 0.10.0"},
       {:heroicons,
